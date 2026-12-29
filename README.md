@@ -139,7 +139,7 @@ This is a portfolio project, not a certified billing system.
 
 ## Author
 
-**Reddy Uday Kiran Reddy**
+**kompala sivateja**
 
 ## License
 
