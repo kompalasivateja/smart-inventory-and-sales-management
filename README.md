@@ -141,6 +141,3 @@ This is a portfolio project, not a certified billing system.
 
 **kompala sivateja**
 
-## License
-
-[MIT](LICENSE)
